@@ -29,7 +29,7 @@ Siga los pasos detallados a continuación para desplegar el entorno de desarroll
 1. Clonación del Repositorio
 Obtenga el código fuente desde el repositorio remoto:
 
-git clone https://github.com/TU_USUARIO/api-rosas-backend.git
+git clone https://github.com/ByronMN911/ApiRestFloricultura.git
 
 cd api-rosas-backend
 
