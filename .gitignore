@@ -1,0 +1,21 @@
+# Autor: Byron Melo
+# Fecha: 17/12/2025
+# Versión: 1.0
+# Descripción:
+#   Este archivo excluye archivos que no se deberían subir como por ejemplo
+#   los videos enviados a través de una petición POST y los videos procesados.
+
+# Ignorar entorno virtual
+venv/
+__pycache__/
+
+# Ignorar base de datos local, cada pc crea su propia BDD
+*.db
+rosas.db
+
+# Ignorar archivos multimedia de prueba (muy pesados)
+uploads/
+processed/
+*.mp4
+*.avi
+

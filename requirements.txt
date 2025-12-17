@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+ultralytics
+opencv-python
+pandas
+numpy
+werkzeug
